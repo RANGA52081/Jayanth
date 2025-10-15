@@ -1,0 +1,101 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marlon | Web Designer</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+  
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Marlon</div>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about-section">About</a></li>
+        <li><a href="#skills-section">Skills</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>Hi,<br>I'm <span class="highlight">Marlon</span><br>Web Designer</h1>
+      <button class="contact-btn">Contact</button>
+      <div class="social-links">
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-behance"></i></a>
+        <a href="#"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-img">
+      <div class="blob">
+        <img src="profile.jpg" alt="Profile">
+      </div>
+    </div>
+  </section>
+   <section class="about-section" id="about-section">
+    <h2>About Me</h2>
+    <p>I'm Jayanth, a passionate web designer with a knack for crafting clean, user-friendly interfaces. I love turning ideas into beautiful digital experiences.</p>
+    <p>With a background in design and front-end development, I bring creativity and precision to every project.</p>
+  </section>
+  <section class="skills-section" id="skills-section">
+    <h2>My Skills</h2>
+    <ul class="skills-list">
+      <li>HTML & CSS</li>
+      <li>JavaScript & React</li>
+      <li>UI/UX Design</li>
+      <li>Responsive Design</li>
+      <li>Adobe XD & Figma</li>
+    </ul>
+  </section>
+  <section id="work" class="work-section">
+  <h2>My Work</h2>
+  <div class="work-grid">
+    <div class="work-item">
+      <img src="{% static 'project1.jpg' %}" alt="Project 1">
+      <h3>Portfolio Website</h3>
+      <p>A sleek personal site built with HTML, CSS, and JavaScript.</p>
+    </div>
+    <div class="work-item">
+      <img src="{% static 'project2.jpg' %}" alt="Project 2">
+      <h3>Landing Page</h3>
+      <p>Responsive landing page for a startup using Bootstrap.</p>
+    </div>
+    <div class="work-item">
+      <img src="{% static 'project3.jpg' %}" alt="Project 3">
+      <h3>Blog Platform</h3>
+      <p>Custom blog built with Django and REST API integration.</p>
+    </div>
+  </div>
+</section>
+
+  <section class="contact-section">
+    <h2>Contact Me</h2>
+    <form id="contact-form">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+<script>
+    // Highlight active menu item on click
+const navLinks = document.querySelectorAll('.nav-links a');
+
+navLinks.forEach(link => {
+  link.addEventListener('click', () => {
+    navLinks.forEach(l => l.classList.remove('active'));
+    link.classList.add('active');
+  });
+});
+
+</script>
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+</html>
